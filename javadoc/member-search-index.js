@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"netJava2026_project_final_fn25657_version2","c":"Client","l":"Client()","u":"%3Cinit%3E()"},{"p":"netJava2026_project_final_fn25657_version2","c":"Client","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();

@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"netJava2026_project_final_fn25657_version2","l":"Client"}];updateSearchResults();
